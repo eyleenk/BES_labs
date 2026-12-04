@@ -1,0 +1,971 @@
+Archive member included to satisfy reference by file (symbol)
+
+../ti//libdriver.a(uart.o)    verify.o (UARTClockSourceSet)
+../ti//libdriver.a(interrupt.o)
+                              ../ti//libdriver.a(uart.o) (IntRegister)
+../ti//libdriver.a(cpu.o)     ../ti//libdriver.a(interrupt.o) (CPUcpsid)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+                              analog_temp.o (__aeabi_dmul)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+                              analog_temp.o (__aeabi_dsub)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+                              analog_temp.o (__aeabi_ddiv)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_truncdfsf2.o)
+                              analog_temp.o (__aeabi_d2f)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (exit)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (memset)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_init_array)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o) (_impure_data)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o) (_malloc_r)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o) (_fflush_r)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o) (__malloc_lock)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o) (__sread)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o) (_lseek_r)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o) (_read_r)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o) (_sbrk_r)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o) (_write_r)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o) (_close_r)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o) (errno)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o) (_free_r)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o) (_sbrk)
+/usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+                              /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o) (_exit)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .init_array    0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .tm_clone_table
+                0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.deregister_tm_clones
+                0x00000000       0x1c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.register_tm_clones
+                0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .data.__dso_handle
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.__do_global_dtors_aux
+                0x00000000       0x28 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.frame_dummy
+                0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss.completed.1
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss.object.0  0x00000000       0x18 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x00000000       0x7c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.extab     0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.exidx     0x00000000       0x10 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_line_str
+                0x00000000       0xdf /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.attributes
+                0x00000000       0x20 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .group         0x00000000        0xc main.o
+ .text          0x00000000        0x0 main.o
+ .data          0x00000000        0x0 main.o
+ .bss           0x00000000        0x0 main.o
+ .text.RunMode  0x00000000       0x1c main.o
+ .text.Delay2s  0x00000000       0x2c main.o
+ .group         0x00000000        0xc analog_temp.o
+ .group         0x00000000        0xc analog_temp.o
+ .group         0x00000000        0xc analog_temp.o
+ .group         0x00000000        0xc analog_temp.o
+ .group         0x00000000        0xc analog_temp.o
+ .group         0x00000000        0xc analog_temp.o
+ .group         0x00000000        0xc analog_temp.o
+ .group         0x00000000        0xc analog_temp.o
+ .group         0x00000000        0xc analog_temp.o
+ .text          0x00000000        0x0 analog_temp.o
+ .data          0x00000000        0x0 analog_temp.o
+ .bss           0x00000000        0x0 analog_temp.o
+ .debug_macro   0x00000000      0xacc analog_temp.o
+ .debug_macro   0x00000000       0x22 analog_temp.o
+ .debug_macro   0x00000000       0x56 analog_temp.o
+ .debug_macro   0x00000000       0x51 analog_temp.o
+ .debug_macro   0x00000000      0x103 analog_temp.o
+ .debug_macro   0x00000000       0x6a analog_temp.o
+ .debug_macro   0x00000000      0x1df analog_temp.o
+ .debug_macro   0x00000000       0x58 analog_temp.o
+ .debug_macro   0x00000000     0xb522 analog_temp.o
+ .group         0x00000000        0xc startup.o
+ .group         0x00000000        0xc startup.o
+ .group         0x00000000        0xc startup.o
+ .group         0x00000000        0xc startup.o
+ .group         0x00000000        0xc startup.o
+ .group         0x00000000        0xc startup.o
+ .group         0x00000000        0xc startup.o
+ .group         0x00000000        0xc startup.o
+ .group         0x00000000        0xc startup.o
+ .text          0x00000000        0x0 startup.o
+ .data          0x00000000        0x0 startup.o
+ .bss           0x00000000        0x0 startup.o
+ .debug_macro   0x00000000      0xacc startup.o
+ .debug_macro   0x00000000       0x22 startup.o
+ .debug_macro   0x00000000       0x56 startup.o
+ .debug_macro   0x00000000       0x51 startup.o
+ .debug_macro   0x00000000      0x103 startup.o
+ .debug_macro   0x00000000       0x6a startup.o
+ .debug_macro   0x00000000      0x1df startup.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .group         0x00000000        0xc uartstdio.o
+ .text          0x00000000        0x0 uartstdio.o
+ .data          0x00000000        0x0 uartstdio.o
+ .bss           0x00000000        0x0 uartstdio.o
+ .rodata.g_pcHex
+                0x00000000        0x4 uartstdio.o
+ .text.UARTgets
+                0x00000000       0xf0 uartstdio.o
+ .text.UARTgetc
+                0x00000000       0x28 uartstdio.o
+ .bss.bLastWasCR.0
+                0x00000000        0x1 uartstdio.o
+ .debug_macro   0x00000000      0xacc uartstdio.o
+ .debug_macro   0x00000000       0x22 uartstdio.o
+ .debug_macro   0x00000000       0x22 uartstdio.o
+ .debug_macro   0x00000000       0x56 uartstdio.o
+ .debug_macro   0x00000000       0x51 uartstdio.o
+ .debug_macro   0x00000000      0x103 uartstdio.o
+ .debug_macro   0x00000000       0x6a uartstdio.o
+ .debug_macro   0x00000000      0x1df uartstdio.o
+ .debug_macro   0x00000000       0x58 uartstdio.o
+ .debug_macro   0x00000000       0x67 uartstdio.o
+ .group         0x00000000        0xc syscalls.o
+ .text          0x00000000        0x0 syscalls.o
+ .data          0x00000000        0x0 syscalls.o
+ .bss           0x00000000        0x0 syscalls.o
+ .text._close   0x00000000       0x18 syscalls.o
+ .text._lseek   0x00000000       0x1a syscalls.o
+ .text._read    0x00000000       0x1a syscalls.o
+ .text._write   0x00000000       0x1a syscalls.o
+ .debug_info    0x00000000      0x13c syscalls.o
+ .debug_abbrev  0x00000000       0x92 syscalls.o
+ .debug_aranges
+                0x00000000       0x38 syscalls.o
+ .debug_ranges  0x00000000       0x28 syscalls.o
+ .debug_macro   0x00000000       0x11 syscalls.o
+ .debug_macro   0x00000000      0xacc syscalls.o
+ .debug_line    0x00000000       0x8d syscalls.o
+ .debug_str     0x00000000     0x2ead syscalls.o
+ .comment       0x00000000       0x46 syscalls.o
+ .debug_frame   0x00000000       0xb0 syscalls.o
+ .ARM.attributes
+                0x00000000       0x34 syscalls.o
+ .text          0x00000000        0x0 verify.o
+ .data          0x00000000        0x0 verify.o
+ .bss           0x00000000        0x0 verify.o
+ .text          0x00000000        0x0 ../ti//libdriver.a(uart.o)
+ .data          0x00000000        0x0 ../ti//libdriver.a(uart.o)
+ .bss           0x00000000        0x0 ../ti//libdriver.a(uart.o)
+ .text._UARTIntNumberGet
+                0x00000000       0x44 ../ti//libdriver.a(uart.o)
+ .text.UARTParityModeSet
+                0x00000000        0xc ../ti//libdriver.a(uart.o)
+ .text.UARTParityModeGet
+                0x00000000        0x8 ../ti//libdriver.a(uart.o)
+ .text.UARTFIFOLevelSet
+                0x00000000        0x6 ../ti//libdriver.a(uart.o)
+ .text.UARTFIFOLevelGet
+                0x00000000       0x10 ../ti//libdriver.a(uart.o)
+ .text.UARTConfigGetExpClk
+                0x00000000       0x28 ../ti//libdriver.a(uart.o)
+ .text.UARTEnable
+                0x00000000       0x16 ../ti//libdriver.a(uart.o)
+ .text.UARTDisable
+                0x00000000       0x1c ../ti//libdriver.a(uart.o)
+ .text.UARTConfigSetExpClk
+                0x00000000       0x48 ../ti//libdriver.a(uart.o)
+ .text.UARTFIFOEnable
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTFIFODisable
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTEnableSIR
+                0x00000000       0x12 ../ti//libdriver.a(uart.o)
+ .text.UARTDisableSIR
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTSmartCardEnable
+                0x00000000       0x16 ../ti//libdriver.a(uart.o)
+ .text.UARTSmartCardDisable
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTModemControlSet
+                0x00000000        0xc ../ti//libdriver.a(uart.o)
+ .text.UARTModemControlClear
+                0x00000000        0xe ../ti//libdriver.a(uart.o)
+ .text.UARTModemControlGet
+                0x00000000        0x8 ../ti//libdriver.a(uart.o)
+ .text.UARTModemStatusGet
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTFlowControlSet
+                0x00000000        0xc ../ti//libdriver.a(uart.o)
+ .text.UARTFlowControlGet
+                0x00000000        0x8 ../ti//libdriver.a(uart.o)
+ .text.UARTTxIntModeSet
+                0x00000000        0xc ../ti//libdriver.a(uart.o)
+ .text.UARTTxIntModeGet
+                0x00000000        0x8 ../ti//libdriver.a(uart.o)
+ .text.UARTCharsAvail
+                0x00000000        0xc ../ti//libdriver.a(uart.o)
+ .text.UARTSpaceAvail
+                0x00000000        0xc ../ti//libdriver.a(uart.o)
+ .text.UARTCharGetNonBlocking
+                0x00000000        0xe ../ti//libdriver.a(uart.o)
+ .text.UARTCharGet
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTCharPutNonBlocking
+                0x00000000       0x10 ../ti//libdriver.a(uart.o)
+ .text.UARTCharPut
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTBreakCtl
+                0x00000000       0x16 ../ti//libdriver.a(uart.o)
+ .text.UARTBusy
+                0x00000000        0x8 ../ti//libdriver.a(uart.o)
+ .text.UARTIntRegister
+                0x00000000       0x1a ../ti//libdriver.a(uart.o)
+ .text.UARTIntUnregister
+                0x00000000       0x16 ../ti//libdriver.a(uart.o)
+ .text.UARTIntEnable
+                0x00000000        0x8 ../ti//libdriver.a(uart.o)
+ .text.UARTIntDisable
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTIntStatus
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTIntClear
+                0x00000000        0x4 ../ti//libdriver.a(uart.o)
+ .text.UARTDMAEnable
+                0x00000000        0x8 ../ti//libdriver.a(uart.o)
+ .text.UARTDMADisable
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UARTRxErrorGet
+                0x00000000        0x8 ../ti//libdriver.a(uart.o)
+ .text.UARTRxErrorClear
+                0x00000000        0x6 ../ti//libdriver.a(uart.o)
+ .text.UARTClockSourceGet
+                0x00000000        0x6 ../ti//libdriver.a(uart.o)
+ .text.UART9BitEnable
+                0x00000000        0xe ../ti//libdriver.a(uart.o)
+ .text.UART9BitDisable
+                0x00000000        0xe ../ti//libdriver.a(uart.o)
+ .text.UART9BitAddrSet
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .text.UART9BitAddrSend
+                0x00000000       0x2c ../ti//libdriver.a(uart.o)
+ .text.UARTLoopbackEnable
+                0x00000000        0xa ../ti//libdriver.a(uart.o)
+ .rodata.g_ppui32UARTIntMap
+                0x00000000       0x40 ../ti//libdriver.a(uart.o)
+ .rodata.g_ppui32UARTIntMapSnowflake
+                0x00000000       0x40 ../ti//libdriver.a(uart.o)
+ .text          0x00000000        0x0 ../ti//libdriver.a(interrupt.o)
+ .data          0x00000000        0x0 ../ti//libdriver.a(interrupt.o)
+ .bss           0x00000000        0x0 ../ti//libdriver.a(interrupt.o)
+ .text._IntDefaultHandler
+                0x00000000        0x2 ../ti//libdriver.a(interrupt.o)
+ .text.IntMasterEnable
+                0x00000000        0xe ../ti//libdriver.a(interrupt.o)
+ .text.IntMasterDisable
+                0x00000000        0xe ../ti//libdriver.a(interrupt.o)
+ .text.IntRegister
+                0x00000000       0x34 ../ti//libdriver.a(interrupt.o)
+ .text.IntUnregister
+                0x00000000       0x14 ../ti//libdriver.a(interrupt.o)
+ .text.IntPriorityGroupingSet
+                0x00000000       0x1c ../ti//libdriver.a(interrupt.o)
+ .text.IntPriorityGroupingGet
+                0x00000000       0x24 ../ti//libdriver.a(interrupt.o)
+ .text.IntPrioritySet
+                0x00000000       0x2c ../ti//libdriver.a(interrupt.o)
+ .text.IntPriorityGet
+                0x00000000       0x1c ../ti//libdriver.a(interrupt.o)
+ .text.IntEnable
+                0x00000000       0x60 ../ti//libdriver.a(interrupt.o)
+ .text.IntDisable
+                0x00000000       0x60 ../ti//libdriver.a(interrupt.o)
+ .text.IntIsEnabled
+                0x00000000       0x64 ../ti//libdriver.a(interrupt.o)
+ .text.IntPendSet
+                0x00000000       0x50 ../ti//libdriver.a(interrupt.o)
+ .text.IntPendClear
+                0x00000000       0x40 ../ti//libdriver.a(interrupt.o)
+ .text.IntPriorityMaskSet
+                0x00000000        0x4 ../ti//libdriver.a(interrupt.o)
+ .text.IntPriorityMaskGet
+                0x00000000        0x4 ../ti//libdriver.a(interrupt.o)
+ .text.IntTrigger
+                0x00000000        0xc ../ti//libdriver.a(interrupt.o)
+ .rodata.g_pui32Priority
+                0x00000000       0x20 ../ti//libdriver.a(interrupt.o)
+ .rodata.g_pui32Dii16Regs
+                0x00000000       0x14 ../ti//libdriver.a(interrupt.o)
+ .rodata.g_pui32PendRegs
+                0x00000000       0x14 ../ti//libdriver.a(interrupt.o)
+ vtable         0x00000000      0x400 ../ti//libdriver.a(interrupt.o)
+ .rodata.g_pui32Regs
+                0x00000000       0x9c ../ti//libdriver.a(interrupt.o)
+ .rodata.g_pui32EnRegs
+                0x00000000       0x14 ../ti//libdriver.a(interrupt.o)
+ .rodata.g_pui32UnpendRegs
+                0x00000000       0x14 ../ti//libdriver.a(interrupt.o)
+ .comment       0x00000000       0x71 ../ti//libdriver.a(interrupt.o)
+ .ARM.attributes
+                0x00000000       0x3b ../ti//libdriver.a(interrupt.o)
+ .text          0x00000000        0x0 ../ti//libdriver.a(cpu.o)
+ .data          0x00000000        0x0 ../ti//libdriver.a(cpu.o)
+ .bss           0x00000000        0x0 ../ti//libdriver.a(cpu.o)
+ .text.CPUcpsid
+                0x00000000        0x8 ../ti//libdriver.a(cpu.o)
+ .text.CPUprimask
+                0x00000000        0x6 ../ti//libdriver.a(cpu.o)
+ .text.CPUcpsie
+                0x00000000        0x8 ../ti//libdriver.a(cpu.o)
+ .text.CPUwfi   0x00000000        0x4 ../ti//libdriver.a(cpu.o)
+ .text.CPUbasepriSet
+                0x00000000        0x6 ../ti//libdriver.a(cpu.o)
+ .text.CPUbasepriGet
+                0x00000000        0x6 ../ti//libdriver.a(cpu.o)
+ .comment       0x00000000       0x71 ../ti//libdriver.a(cpu.o)
+ .ARM.attributes
+                0x00000000       0x3b ../ti//libdriver.a(cpu.o)
+ .text          0x00000000      0x254 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .debug_line_str
+                0x00000000       0xd7 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .debug_frame   0x00000000       0x30 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .ARM.attributes
+                0x00000000       0x22 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_truncdfsf2.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_truncdfsf2.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o)
+ .text.exit     0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o)
+ .debug_frame   0x00000000       0x28 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.std      0x00000000       0x6c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0x3c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x30 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .bss.__sf      0x00000000      0x138 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .bss.__stdio_exit_handler
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00000000      0x144 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x3c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
+ .text.memset   0x00000000       0x10 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
+ .debug_frame   0x00000000       0x20 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+ .text.__libc_init_array
+                0x00000000       0x48 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+ .debug_frame   0x00000000       0x2c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x2 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x2 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
+ .data._impure_data
+                0x00000000       0x4c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000      0x100 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_free_list
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x108 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x50 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x28 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x5c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x22 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x38 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x88 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x20 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x20 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xbc /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x38 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
+ .text._free_r  0x00000000       0x94 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x38 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .text._sbrk    0x00000000       0x1c /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .bss.heap_end.0
+                0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .debug_frame   0x00000000       0x20 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .text._exit    0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_frame   0x00000000       0x20 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .eh_frame      0x00000000        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .tm_clone_table
+                0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .ARM.attributes
+                0x00000000       0x34 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .text          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .data          0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .bss           0x00000000        0x0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x00000000        0x8 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .fini          0x00000000        0x8 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .ARM.attributes
+                0x00000000       0x22 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x00040000         xr
+SRAM             0x20000000         0x00008000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+
+.text           0x00000000     0x180b
+                0x00000000                        _text = .
+ *(.isr_vector)
+ .isr_vector    0x00000000      0x26c startup.o
+                0x00000000                g_pfnVectors
+ *(.text*)
+ .text.main     0x0000026c       0x1a main.o
+                0x0000026c                main
+ *fill*         0x00000286        0x2 
+ .text.SleepMode
+                0x00000288       0x18 main.o
+                0x00000288                SleepMode
+ .text.PortFInit
+                0x000002a0       0x94 main.o
+                0x000002a0                PortFInit
+ .text.SysTickInit
+                0x00000334       0x5c main.o
+                0x00000334                SysTickInit
+ .text.SysTickHandler
+                0x00000390        0xc main.o
+                0x00000390                SysTickHandler
+ .text.TempSensorInit
+                0x0000039c      0x11c analog_temp.o
+                0x0000039c                TempSensorInit
+ .text.ADC0In   0x000004b8       0x48 analog_temp.o
+                0x000004b8                ADC0In
+ .text.ConvertToCel
+                0x00000500       0x6c analog_temp.o
+                0x00000500                ConvertToCel
+ .text.PrintTemp
+                0x0000056c       0x6c analog_temp.o
+                0x0000056c                PrintTemp
+ .text.GetTemp  0x000005d8       0x5c analog_temp.o
+                0x000005d8                GetTemp
+ .text.ResetISR
+                0x00000634       0x6c startup.o
+                0x00000634                ResetISR
+ .text.NmiSR    0x000006a0        0x8 startup.o
+ .text.FaultISR
+                0x000006a8        0x8 startup.o
+ .text.IntDefaultHandler
+                0x000006b0        0x8 startup.o
+ .text.UARTStdioConfig
+                0x000006b8       0x98 uartstdio.o
+                0x000006b8                UARTStdioConfig
+ .text.UARTwrite
+                0x00000750       0x68 uartstdio.o
+                0x00000750                UARTwrite
+ .text.UARTvprintf
+                0x000007b8      0x3e8 uartstdio.o
+                0x000007b8                UARTvprintf
+ .text.UARTprintf
+                0x00000ba0       0x24 uartstdio.o
+                0x00000ba0                UARTprintf
+ .text.ConfigureUART
+                0x00000bc4       0x5c verify.o
+                0x00000bc4                ConfigureUART
+ .text.VerifyReg
+                0x00000c20       0x20 verify.o
+                0x00000c20                VerifyReg
+ .text.VerifyPortE
+                0x00000c40       0x9c verify.o
+                0x00000c40                VerifyPortE
+ .text.VerifyPortFInit
+                0x00000cdc       0xac verify.o
+                0x00000cdc                VerifyPortFInit
+ .text.BESGrader
+                0x00000d88       0x22 verify.o
+                0x00000d88                BESGrader
+ .text.UARTClockSourceSet
+                0x00000daa        0x6 ../ti//libdriver.a(uart.o)
+                0x00000daa                UARTClockSourceSet
+ .text          0x00000db0      0x378 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+                0x00000db0                __aeabi_drsub
+                0x00000db8                __subdf3
+                0x00000db8                __aeabi_dsub
+                0x00000dbc                __aeabi_dadd
+                0x00000dbc                __adddf3
+                0x00001034                __aeabi_ui2d
+                0x00001034                __floatunsidf
+                0x00001054                __floatsidf
+                0x00001054                __aeabi_i2d
+                0x00001078                __extendsfdf2
+                0x00001078                __aeabi_f2d
+                0x000010bc                __aeabi_ul2d
+                0x000010bc                __floatundidf
+                0x000010cc                __aeabi_l2d
+                0x000010cc                __floatdidf
+ .text          0x00001128      0x424 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+                0x00001128                __aeabi_dmul
+                0x00001128                __muldf3
+                0x0000137c                __aeabi_ddiv
+                0x0000137c                __divdf3
+ .text          0x0000154c       0xa0 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_truncdfsf2.o)
+                0x0000154c                __aeabi_d2f
+                0x0000154c                __truncdfsf2
+ *(.rodata*)
+ .rodata        0x000015ec       0x2a main.o
+ *fill*         0x00001616        0x2 
+ .rodata        0x00001618       0x19 analog_temp.o
+ *fill*         0x00001631        0x3 
+ .rodata        0x00001634       0x26 uartstdio.o
+ *fill*         0x0000165a        0x2 
+ .rodata.g_ui32UARTBase
+                0x0000165c        0xc uartstdio.o
+ .rodata.g_ui32UARTPeriph
+                0x00001668        0xc uartstdio.o
+ .rodata.VerifyReg.str1.1
+                0x00001674      0x197 verify.o
+                                 0x30 (size before relaxing)
+ .rodata.VerifyPortE.str1.1
+                0x0000180b       0xa9 verify.o
+ .rodata.VerifyPortFInit.str1.1
+                0x0000180b       0xbe verify.o
+                0x0000180b                        _etext = .
+
+.glue_7         0x0000180c        0x0
+ .glue_7        0x0000180c        0x0 linker stubs
+
+.glue_7t        0x0000180c        0x0
+ .glue_7t       0x0000180c        0x0 linker stubs
+
+.vfp11_veneer   0x0000180c        0x0
+ .vfp11_veneer  0x0000180c        0x0 linker stubs
+
+.v4_bx          0x0000180c        0x0
+ .v4_bx         0x0000180c        0x0 linker stubs
+
+.init           0x0000180c        0x4
+ .init          0x0000180c        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0000180c                _init
+
+.fini           0x00001810        0x4
+ .fini          0x00001810        0x4 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x00001810                _fini
+
+.iplt           0x00001814        0x0
+ .iplt          0x00001814        0x0 main.o
+
+.rel.dyn        0x00001814        0x0
+ .rel.iplt      0x00001814        0x0 main.o
+
+.ARM.exidx
+ *(.ARM.exidx*)
+ *(.gnu.linkonce.armexidx.*)
+
+.data           0x20000000        0x0 load address 0x00001814
+                0x20000000                        _data = .
+                0x00001814                        _ldata = LOADADDR (.data)
+ *(vtable)
+ *(.data*)
+                0x20000000                        _edata = .
+
+.igot.plt       0x20000000        0x0 load address 0x00001814
+ .igot.plt      0x20000000        0x0 main.o
+
+.bss            0x20000000      0x204 load address 0x00001814
+                0x20000000                        _bss = .
+ *(.bss*)
+ .bss.pui32Stack
+                0x20000000      0x200 startup.o
+ .bss.g_ui32Base
+                0x20000200        0x4 uartstdio.o
+ *(COMMON)
+                0x20000204                        _ebss = .
+LOAD main.o
+LOAD analog_temp.o
+LOAD startup.o
+LOAD uartstdio.o
+LOAD syscalls.o
+LOAD verify.o
+LOAD ../ti//libdriver.a
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libm.a
+START GROUP
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtend.o
+LOAD /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+OUTPUT(lab.axf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x30
+ .ARM.attributes
+                0x00000000       0x22 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+ .ARM.attributes
+                0x00000022       0x34 main.o
+ .ARM.attributes
+                0x00000056       0x34 analog_temp.o
+ .ARM.attributes
+                0x0000008a       0x34 startup.o
+ .ARM.attributes
+                0x000000be       0x34 uartstdio.o
+ .ARM.attributes
+                0x000000f2       0x34 verify.o
+ .ARM.attributes
+                0x00000126       0x3b ../ti//libdriver.a(uart.o)
+ .ARM.attributes
+                0x00000161       0x22 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+ .ARM.attributes
+                0x00000183       0x22 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+ .ARM.attributes
+                0x000001a5       0x22 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_truncdfsf2.o)
+
+.comment        0x00000000       0xfb
+ .comment       0x00000000       0xfb main.o
+                                 0x46 (size before relaxing)
+ .comment       0x000000fb       0x46 analog_temp.o
+ .comment       0x000000fb       0x46 startup.o
+ .comment       0x000000fb       0x46 uartstdio.o
+ .comment       0x000000fb       0x47 verify.o
+ .comment       0x000000fb       0x71 ../ti//libdriver.a(uart.o)
+
+.debug_info     0x00000000      0x845
+ .debug_info    0x00000000      0x168 main.o
+ .debug_info    0x00000168      0x1ab analog_temp.o
+ .debug_info    0x00000313      0x189 startup.o
+ .debug_info    0x0000049c      0x3a9 uartstdio.o
+
+.debug_abbrev   0x00000000      0x43e
+ .debug_abbrev  0x00000000      0x10d main.o
+ .debug_abbrev  0x0000010d      0x101 analog_temp.o
+ .debug_abbrev  0x0000020e       0xf8 startup.o
+ .debug_abbrev  0x00000306      0x138 uartstdio.o
+
+.debug_aranges  0x00000000      0x110
+ .debug_aranges
+                0x00000000       0x50 main.o
+ .debug_aranges
+                0x00000050       0x40 analog_temp.o
+ .debug_aranges
+                0x00000090       0x38 startup.o
+ .debug_aranges
+                0x000000c8       0x48 uartstdio.o
+
+.debug_ranges   0x00000000       0xd0
+ .debug_ranges  0x00000000       0x40 main.o
+ .debug_ranges  0x00000040       0x30 analog_temp.o
+ .debug_ranges  0x00000070       0x28 startup.o
+ .debug_ranges  0x00000098       0x38 uartstdio.o
+
+.debug_macro    0x00000000    0x11d96
+ .debug_macro   0x00000000       0x9c main.o
+ .debug_macro   0x0000009c      0xacc main.o
+ .debug_macro   0x00000b68       0x22 main.o
+ .debug_macro   0x00000b8a       0x56 main.o
+ .debug_macro   0x00000be0       0x51 main.o
+ .debug_macro   0x00000c31      0x103 main.o
+ .debug_macro   0x00000d34       0x6a main.o
+ .debug_macro   0x00000d9e      0x1df main.o
+ .debug_macro   0x00000f7d       0x22 main.o
+ .debug_macro   0x00000f9f       0x58 main.o
+ .debug_macro   0x00000ff7     0xb522 main.o
+ .debug_macro   0x0000c519       0x89 analog_temp.o
+ .debug_macro   0x0000c5a2       0x75 startup.o
+ .debug_macro   0x0000c617     0x1342 startup.o
+ .debug_macro   0x0000d959       0x67 startup.o
+ .debug_macro   0x0000d9c0       0xd9 uartstdio.o
+ .debug_macro   0x0000da99      0x946 uartstdio.o
+ .debug_macro   0x0000e3df      0x25e uartstdio.o
+ .debug_macro   0x0000e63d      0x42a uartstdio.o
+ .debug_macro   0x0000ea67       0x10 uartstdio.o
+ .debug_macro   0x0000ea77       0x10 uartstdio.o
+ .debug_macro   0x0000ea87      0xef8 uartstdio.o
+ .debug_macro   0x0000f97f     0x1815 uartstdio.o
+ .debug_macro   0x00011194      0xa88 uartstdio.o
+ .debug_macro   0x00011c1c      0x17a uartstdio.o
+
+.debug_line     0x00000000     0x1063
+ .debug_line    0x00000000      0x3b0 main.o
+ .debug_line    0x000003b0      0x3e8 analog_temp.o
+ .debug_line    0x00000798      0x2ce startup.o
+ .debug_line    0x00000a66      0x5fd uartstdio.o
+
+.debug_str      0x00000000    0x5a384
+ .debug_str     0x00000000    0x5a384 main.o
+                              0x3d184 (size before relaxing)
+ .debug_str     0x0005a384    0x3d153 analog_temp.o
+ .debug_str     0x0005a384     0x90de startup.o
+ .debug_str     0x0005a384    0x20d74 uartstdio.o
+
+.debug_frame    0x00000000      0x450
+ .debug_frame   0x00000000       0xe8 main.o
+ .debug_frame   0x000000e8       0xc4 analog_temp.o
+ .debug_frame   0x000001ac       0x7c startup.o
+ .debug_frame   0x00000228      0x108 uartstdio.o
+ .debug_frame   0x00000330       0xac /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+ .debug_frame   0x000003dc       0x50 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+ .debug_frame   0x0000042c       0x24 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_truncdfsf2.o)
+
+.debug_line_str
+                0x00000000       0xd7
+ .debug_line_str
+                0x00000000       0xd7 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+ .debug_line_str
+                0x000000d7       0xd7 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+ .debug_line_str
+                0x000000d7       0xd7 /usr/local/share/arm-gnu-toolchain-13.3.rel1-darwin-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_truncdfsf2.o)
